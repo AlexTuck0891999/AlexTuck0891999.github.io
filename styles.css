@@ -1,0 +1,21 @@
+/* ====================
+COLOR PALETTE
+======================*/
+
+:root {
+
+    /* Autumn Harvest */
+    --darkwine: #6f1d1b;
+    --camel: #bb9457;
+    --darkcoffee: #432818;
+    --chocolatebrown: #99582a;
+    --lightapricot: #ffe6a7;
+
+    /* Golden Glow */
+    --olive: #7c6a0a;
+    --drysage: #babd8d;
+    --peachfuzz: #ffdac6;
+    --carrotorange: #fa9500;
+    --cayennered: #eb6424;
+
+}
