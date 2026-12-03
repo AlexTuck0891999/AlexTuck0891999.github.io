@@ -5,12 +5,13 @@
     <!-- Alex Tuck | 12/09/2026 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Final Resume Webpage</title>
+    <title>Alex Tuck | Final Resume Webpage</title>
     <link rel="stylesheet" href="styles.css">
 
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header">
         <div class="announcement">
@@ -26,7 +27,7 @@
 
             <div class="header-location">
                 <p>Ozarks Technical Community College</p>
-                <p>A.S. Computer Science - Graduating in 2027</p>
+                <p>A.S. Computer Science - Expected Graduation in 2027</p>
                 <a href="#contact">Contact Me!</a>
             </div>
         </div>
@@ -34,29 +35,90 @@
         <nav class="main-nav" aria-label="main navigation">
             <ul class="container nav-list">
                 <li>
-                    <a href="index.html" aria-current="page">About Me</a>
+                    <a href="#about">About Me</a>
                 </li>
                 <li>
-                    <a href="index.html" aria-current="page">Skills &amp;Experience</a>
+                    <a href="#skills">Skills &amp;Experience</a>
                 </li>
                 <li>
                     <a href="projects.html" aria-current="page">Past Projects</a>
                 </li>
             </ul>
         </nav>
-
-
-
     </header>
 
     <main id="main-content" tabindex="-1">
-        <section class="hero">
+        <section class="hero" id="about">
             <div class="container hero-content">
+                <div class="about-profile">
+                    <h1>About Me</h1>
 
+                    <div class="portrait-frame">
+                        <img src="images/alexander-tuck.jpg" alt="image of Alex Tuck in makeup because it's silly">
+                    </div>
+                </div>
+
+                <div class="hero-message">
+                    <h2>Hi, I'm Alex Tuck!</h2>
+
+                    <p>I'm a passionate web developer with a strong foundation in computer science. I love creating
+                        engaging and user-friendly websites that make a difference.</p>
+
+                    <a class="button-link" href="projects.html">View My Projects</a>
+                </div>
             </div>
         </section>
 
+        <section class="container section-block" id="experience">
+            <h2>Skills &amp; Experience</h2>
 
+            <div class="resume-grid">
+                <article class="panel">
+                    <h3>Technical Skills</h3>
+
+                    <ul class="skills-list">
+                        <li>HTML5 and CSS3</li>
+                        <li>Responsive Web Design</li>
+                        <li>Version Control (Git)</li>
+                        <li>Front-End Frameworks (Bootstrap)</li>
+                        <li>Basic Back-End Development</li>
+                    </ul>
+                </article>
+
+                <article class="panel">
+                    <h3>Classroom Experience</h3>
+                    <ul class="skills-list">
+                        <li>Developed multiple web projects as part of coursework</li>
+                        <li>Collaborated with peers on coding assignments</li>
+                        <li>Participated in code reviews and debugging sessions</li>
+                        <li>Learned best practices for web development</li>
+                    </ul>
+                </article>
+
+                <article class="panel">
+                    <h3>Professional Experience</h3>
+                    <ul class="skills-list">
+                        <li>Currently working in Quality at the Greene County 31st Judicial Circuit, Juvenile Office</li>
+                        <li>Assisted in building and maintaining web-based applications</li>
+                        <li>Gained experience in project management and stakeholder communication</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2>Contact Me!</h2>
+                <p>Have a question about one of my projects or want to discuss a potential opportunity? Feel free to reach out! Email me at <a href="mailto:at0891999@otc.edu">OTC student email.</a></p>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container footer-layout">
+                <p>&copy; 2026 Alexander Tuck. All rights reserved.</p>
+                <p>Designed and developed by Alex Tuck.</p>
+            </div>
+        </footer>
 
     </main>
 

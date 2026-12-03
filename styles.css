@@ -19,3 +19,15 @@ COLOR PALETTE
     --cayennered: #eb6424;
 
 }
+
+/* =======================
+BASE STYLES AND TYPOGRAPHY
+=========================*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+}
