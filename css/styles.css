@@ -29,5 +29,16 @@ BASE STYLES AND TYPOGRAPHY
 }
 
 body {
-
+    margin: 0;
+    background-color: var(--lightapricot);
+    color: var(--darkwine);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
 }
+
+.container {
+    width: 90%;
+    max-width: 70rem;
+    margin: 0 auto;
+}
+
