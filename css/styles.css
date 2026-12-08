@@ -25,32 +25,38 @@ COLOR PALETTE
     --muted: #68594e;
     --border: #d7c9b8;
 
+    /* Miscellaneous */
     --forest: #243c32;
     --navy: #293b52;
+    --wine: #722f3a;
+    --gold: #b59b68;
+    --peach: #f0d9c8;
+    --ink: #302d28;
 
 }
 
-/* =======================
-BASE STYLES AND TYPOGRAPHY
-=========================*/
+/* ==========================
+   Base Styles and Typography
+========================== */
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    background-color: var(--border);
-    color: var(--darkcoffee);
+    background-color: var(--parchment);
+    color: var(--ink);
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.65;
 }
 
-.site-container,
-.container {
+.site-container {
     width: 90%;
     max-width: 70rem;
-    margin: 0 auto;
+    margin-inline: auto;
 }
 
 h1,
@@ -61,46 +67,42 @@ p {
 }
 
 h1,
-.site-name,
-.name {
+.site-name {
     font-family: "UnifrakturMaguntia", Georgia, serif;
-    font-weight: 400;
     font-style: normal;
+    font-weight: 400;
 }
 
 h2,
-h3,
-.intro-heading {
-    font-family: Georgia, 'Times New Roman', Times, serif;
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
 }
 
 h1,
 h2,
 h3 {
-    color: var(--deepwine);
-    line-height: 1.15;
+    color: var(--parchment);
 }
 
 h1 {
     font-size: 2.75rem;
-    line-height: 1.25;
+    line-height: 1.15;
 }
 
 h2 {
-    margin-bottom: 1.4rem;
     font-size: 2rem;
     line-height: 1.2;
 }
 
 h3 {
-    margin-bottom: 0.65rem;
     font-size: 1.4rem;
-    line-height: 1.25;
+    line-height: 1.3;
 }
 
 a {
-    color: var(--darkwine);
-    text-underline-offset: 0.2rem;
+    color: var(--ink);
+    text-underline-offset: 0.2em;
 }
 
 a:hover {
@@ -108,20 +110,22 @@ a:hover {
     text-decoration-thickness: 2px;
 }
 
-a:focus-visible {
+a:focus-visible,
+button:focus-visible {
     outline: 3px solid currentColor;
     outline-offset: 3px;
 }
 
 img {
-    display:block;
+    display: block;
     max-width: 100%;
     height: auto;
 }
 
-/* =======================
-SKIP LINK
-=========================*/
+
+/* ==========================
+   Skip Link
+========================== */
 
 .skip-link {
     position: absolute;
@@ -129,75 +133,169 @@ SKIP LINK
     left: 1rem;
     z-index: 10;
     padding: 0.65rem 1rem;
-    border-radius: 0.3rem;
-    background-color: var(--ivory);
+    border-radius: 0.25rem;
+    background-color: var(--parchment);
     color: var(--deepwine);
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .skip-link:focus {
     top: 0.5rem;
 }
 
-/* =======================
-HEADER STYLES
-=========================*/
-
-.site-header {
-    background-color: var(--parchment);
-    color: var(--darkcoffee);
-}
+/* ==========================
+   Announcement
+========================== */
 
 .announcement {
     background-color: var(--navy);
-    color: var(--ivory);
-    font-size: 0.75rem;
+    color: var(--parchment);
+    text-align: center;
+}
+
+.announcement a {
+    display: inline-block;
+    padding: 0.55rem 1rem;
+    color: var(--parchment);
+    font-size: 0.8rem;
+    font-weight: 700;
     letter-spacing: 0.12em;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.announcement a:hover,
+.announcement a:focus-visible {
+    text-decoration: underline;
+}
+
+.announcement a:focus-visible {
+    outline-offset: -3px;
+}
+
+/* ==========================
+   Header
+========================== */
+
+.site-header {
+    background-color: var(--navy);
 }
 
 .name-row {
-    margin-block: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    width: 88%;
+    max-width: 60rem;
+    margin: 1rem auto;
     padding: 1.5rem;
-    border: 1px solid var(--camel);
-    background-color: var(--ivory);
+    background-color: var(--parchment);
+    border-radius: 1rem;
+    outline: 1px solid var(--gold);
+    outline-offset: 3px;
 }
 
-.site-name,
-.name {
-    color: var(--deepwine);
-    font-size: clamp(1.8rem, 4vw, 2.65rem);
+.site-name {
+    display: inline-block;
+    color: var(--forest);
+    font-size: clamp(2.4rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    text-decoration: none;
+    
 }
 
-.site-name:hover,
-.name:hover {
-    color: var(--darkwine);
+.site-name:hover {
+    color: var(--wine);
 }
 
-.site-name span,
-.name span {
-    color: var(--muted);
+.identity > a:last-child {
+    font-weight: 700;
 }
 
 .header-location {
     color: var(--muted);
+    font-size: 0.95rem;
 }
 
 .header-location p:first-child {
-    color: var(--darkcoffee);
+    margin-bottom: 0.25rem;
+    color: var(--forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    font-weight: 700;
 }
 
-.header-location a {
-    color: var(--darkwine);
-    text-decoration-color: currentColor;
+.name-row .site-name {
+    display: block;
+    text-decoration: none;
 }
 
-/* =======================
-NAVIGATION STYLES
-=========================*/
+.name-row .site-name:hover,
+.name-row .site-name:focus-visible {
+    text-decoration: underline;
+}
+
+.name-row .identity p {
+    margin: 0;
+    color: var(--muted);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.name-row .header-name p,
+.name-row .header-location p {
+    margin: 0;
+    color: var(--muted);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.name-row .header-name p:first-child,
+.name-row .header-location p:first-child {
+    margin-bottom: 0.25rem;
+    color: var(--forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.name-row .header-location a {
+    display: inline-block;
+    margin-top: 0.25rem;
+    color: var(--wine);
+    font-weight: 700;
+}
+
+/* ==========================
+Bootstrap Nav
+========================== */
 
 .main-nav {
-    border-top: 0;
-    background-color: var(--navy);
+    border-block: 1px solid var(--muted);
+    background-color: var(--muted);
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    margin-block: 0;
+    padding: 0;
+    list-style: none;
+    column-gap: 3rem;
+}
+
+.main-nav .nav-link {
+    display: block;
+    padding: 0.7rem 1.15rem;
+    color: var(--ivory);
+    text-align: center;
+    font-weight: 700;
 }
 
 .main-nav .nav-link:hover,
@@ -205,139 +303,339 @@ NAVIGATION STYLES
 .main-nav .nav-link[aria-current="page"] {
     background-color: var(--ivory);
     color: var(--navy);
-    text-decoration-color: var(--navy);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
 }
 
 .main-nav .nav-link:focus-visible {
-    outline-color: var(--navy);
+    outline: 2px solid var(--navy);
+    outline-offset: -4px;
+    box-shadow: none;
 }
 
-/* =======================
-ABOUT ME SECTION
-=========================*/
+/* ==========================
+   Banners
+========================== */
 
-.hero {
-    padding-block: 2.5rem;
-    border-bottom: 1px solid var(--border);
+.page-banner {
+    display: grid;
+    place-items: center;
+    padding: 2rem 5%;
+    background-color: var(--parchment);
+    text-align: center;
 }
+
+.page-banner h1 {
+    width: min(100%, 34rem);
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--gold);
+    background-color: var(--ivory);
+    color: var(--deepwine);
+}
+
+.projects-banner {
+    min-height: 13rem;
+    background-color: var(--forest);
+    background-image:
+        linear-gradient(rgba(26, 43, 35, 0.65), rgba(26, 43, 35, 0.65)),
+        url("../images/baitshop-preview.png");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.contact-banner {
+    background-color: var(--peach);
+}
+
+/* ==========================
+   About Me
+========================== */
 
 .about-hero {
-    border-bottom-color: var(--darkwine);
-    background-color: var(--ivory);
-    color: var(--darkwine);
+    padding-block: 2.5rem;
+    border-bottom: 1px solid var(--gold);
+    background-color: var(--darkcoffee);
+    color: var(--ivory);
 }
 
-.projects-hero {
-    background-color: var(--ivory);
-}
-
-.about-layout,
-.projects-intro {
+.about-layout {
     display: grid;
-    gap: 1.5rem;
+    gap: 1.75rem;
 }
 
 .about-profile {
     display: grid;
     justify-items: start;
-    gap: 0.85rem;
+    gap: 1.15rem;
 }
 
 .about-hero h1,
 .about-hero h2 {
-    color: var(--darkwine);
+    color: var(--parchment);
 }
 
 .intro-copy {
     max-width: 60ch;
 }
 
-.intro-copy h2,
-.intro-heading {
-    margin-bottom: 0.75rem;
-    font-size: 1.75rem;
-    line-height: 1.35;
-}
-
-.intro-copy p {
-    line-height: 1.75;
-}
-
-/* =======================
-PICTURE - SELF PORTRAIT
-=========================*/
-
-.about-hero {
-    border-block: 1px solid var(--camel);
-    background-color: var(--forest);
-    color: var(--ivory);
-}
-
-.about-hero h1,
-.about-hero h2 {
-    color: var(--ivory);
-}
-
-.about-profile {
-    gap: 1.25rem;
-}
-
-.portrait-frame {
-    border: 4px solid var(--ivory);
-    border-radius: 8rem 8rem 0.25rem 0.25rem;
-    outline: 1px solid var(--camel);
-    outline-offset: 4px;
-    background-color: var(--ivory);
-    box-shadow: none;
-}
-
 .about-hero .intro-copy h2 {
-    font-size: clamp(2rem, 3.5vw, 3.1rem);
+    margin-bottom: 0.85rem;
+    font-size: clamp(2rem, 3.5vw, 3rem);
     font-style: italic;
-    font-weight: 400;
 }
 
 .about-hero .intro-copy p {
     max-width: 54ch;
     line-height: 1.8;
+    color: var(--parchment);
 }
 
-.btn-portrait {
-    --bs-btn-color: var(--forest);
-    --bs-btn-bg: var(--ivory);
-    --bs-btn-border-color: var(--ivory);
-    --bs-btn-hover-color: var(--forest);
-    --bs-btn-hover-bg: var(--warm-cream);
-    --bs-btn-hover-border-color: var(--warm-cream);
-    --bs-btn-active-color: var(--forest);
-    --bs-btn-active-bg: var(--warm-cream);
-    --bs-btn-active-border-color: var(--warm-cream);
-    --bs-btn-border-radius: 2rem;
+.intro-project-link {
+    display: inline-block;
+    margin-top: 1.25rem;
+    color: var(--parchment);
+    font-weight: 700;
+    text-decoration-color: var(--gold);
+    text-underline-offset: 0.35em;
 }
 
-.btn-portrait:focus-visible {
-    outline-color: var(--ivory);
+.intro-project-link:hover,
+.intro-project-link:focus-visible {
+    color: var(--parchment);
+    text-decoration-thickness: 2px;
+}
+
+/* ==========================
+   Arched Portrait
+========================== */
+
+.portrait-frame {
+    width: 100%;
+    max-width: 160px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border: 4px solid var(--ivory);
+    border-radius: 8rem 8rem 0.2rem 0.2rem;
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+    background-color: var(--ivory);
 }
 
 .portrait-frame img {
-    display: block;
     width: 100%;
-    height: auto;
-    border-radius: 8rem 8rem 0.25rem 0.25rem;
+    height: 100%;
     object-fit: cover;
-    object-position: top;
+    object-position: center 30%;
+}
+
+/* ==========================
+   Home Page
+========================== */
+
+.section-block {
+    padding-block: 2.75rem;
+}
+
+#experience > h2 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+#experience > h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--gold);
+}
+
+.resume-grid {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.resume-card {
+    --bs-card-bg: var(--ivory);
+    --bs-card-color: var(--ink);
+    --bs-card-border-color: var(--border);
+    --bs-card-border-radius: 0.25rem;
+    --bs-card-spacer-x: 1.35rem;
+    --bs-card-spacer-y: 1.35rem;
+
+    border-top: 3px solid var(--gold);
+}
+
+.resume-card h3 {
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--forest);
+}
+
+.skills-list {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.skills-list li + li {
+    margin-top: 0.55rem;
+}
+
+.skills-list li::marker {
+    color: var(--wine);
+}
+
+.contact-section {
+    padding-block: 2.25rem;
+    border-top: 1px solid var(--gold);
+    background-color: var(--peach);
+}
+
+.contact-section h2 {
+    margin-bottom: 0.5rem;
+    font-style: italic;
+}
+
+.contact-section a {
+    font-weight: 700;
+}
+
+/* ==========================
+   Projects Page
+========================== */
+
+.projects-intro {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.project-summary {
+    margin-bottom: 2rem;
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid var(--gold);
+}
+
+.project-summary h3 {
+    margin-bottom: 0.45rem;
+    color: var(--forest);
+    font-style: italic;
+}
+
+.portfolio-entry {
+    height: 100%;
+}
+
+.portfolio-entry > a:first-child {
+    display: block;
+    border-radius: 50% 50% 0 0;
+}
+
+.arched-preview {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    border: 1px solid var(--border);
+    border-radius: 50% 50% 0 0;
+    background-color: var(--ivory);
+    object-fit: cover;
     object-position: center top;
 }
 
-/* =======================
-BUTTON STYLES
-=========================*/
+.portfolio-entry h3 {
+    margin: 1rem 0 0.45rem;
+    color: var(--forest);
+    font-size: 1.6rem;
+}
 
-.btn-project,
-.btn-portrait {
+.portfolio-entry p {
+    margin-bottom: 0.65rem;
+}
+
+.portfolio-entry > a:last-child {
+    font-weight: 700;
+}
+
+/* ==========================
+   Contact Page
+========================== */
+
+.contact-panel {
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border: 1px solid var(--gold);
+    border-radius: 0.65rem;
+    background-color: var(--ivory);
+}
+
+.contact-panel h2 {
+    margin-bottom: 0.6rem;
+}
+
+.contact-panel p {
+    max-width: 65ch;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.75rem;
+}
+
+.contact-details {
+    display: grid;
+    align-content: start;
+    gap: 1.1rem;
+}
+
+.field-row,
+.question-field {
+    display: grid;
+    gap: 0.4rem;
+}
+
+.contact-form label {
+    color: var(--deepwine);
+    font-weight: 700;
+}
+
+.contact-form .form-control {
+    min-width: 0;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--muted);
+    border-radius: 0.25rem;
+    background-color: var(--ivory);
+    color: var(--ink);
+    font: inherit;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--forest);
+    outline: 2px solid var(--forest);
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+.contact-form textarea {
+    min-height: 10rem;
+    resize: vertical;
+}
+
+.question-field button {
+    justify-self: end;
+    margin-top: 0.4rem;
+}
+
+/* ==========================
+   Bootstrap Send Button
+========================== */
+
+.btn-project {
     --bs-btn-color: var(--ivory);
-    --bs-btn-bg: var(--darkwine);
-    --bs-btn-border-color: var(--darkwine);
+    --bs-btn-bg: var(--wine);
+    --bs-btn-border-color: var(--wine);
 
     --bs-btn-hover-color: var(--ivory);
     --bs-btn-hover-bg: var(--deepwine);
@@ -347,178 +645,50 @@ BUTTON STYLES
     --bs-btn-active-bg: var(--deepwine);
     --bs-btn-active-border-color: var(--deepwine);
 
-    --bs-btn-padding-x: 1.1rem;
+    --bs-btn-padding-x: 1.25rem;
     --bs-btn-padding-y: 0.65rem;
+    --bs-btn-border-radius: 0.25rem;
     --bs-btn-font-weight: 700;
-    --bs-btn-border-radius: 0.35rem;
 }
 
-.btn-portrait {
-    margin-top: 1.25rem;
-}
-
-.btn-project:hover,
-.btn-portrait:hover {
+.btn-project:hover {
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
 
-.btn-project:focus-visible,
-.btn-portrait:focus-visible {
-    outline: 3px solid var(--darkwine);
+.btn-project:focus-visible {
+    outline: 3px solid var(--wine);
     outline-offset: 3px;
     box-shadow: none;
 }
 
-/* ====================
-   Skills and Experience
-==================== */
-
-.section-block > h2 {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    margin-bottom: 1.6rem;
-}
-
-.section-block > h2::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background-color: var(--camel);
-}
-
-.resume-card,
-.project-card {
-    --bs-card-bg: var(--ivory);
-    --bs-card-border-color: var(--border);
-    --bs-card-border-radius: 0.15rem;
-    box-shadow: none;
-}
-
-.resume-card {
-    border-top: 2px solid var(--camel);
-}
-
-.resume-card h3,
-.project-card h3 {
-    color: var(--forest);
-}
-
-.detail {
-    color: var(--muted);
-    font-weight: 600;
-}
-
-.projects-hero {
-    border-bottom: 1px solid var(--camel);
-    background-color: var(--warm-cream);
-}
-
-.projects-hero .intro-heading {
-    color: var(--deepwine);
-    font-style: italic;
-}
-
-.project-preview {
-    padding: 0.7rem;
-    border-bottom: 1px solid var(--border);
-    border-radius: 0;
-    background-color: var(--ivory);
-    object-fit: cover;
-    object-position: top;
-}
-
-.btn-project {
-    --bs-btn-border-radius: 0.2rem;
-}
-
-
-/* ====================
-   CARDS
-==================== */
-
-.section-block {
-    padding-block: 2.75rem;
-}
-
-.resume-grid {
-    display: grid;
-    gap: 1.25rem;
-}
-
-.resume-card,
-.project-card {
-    --bs-card-bg: var(--ivory);
-    --bs-card-color: var(--darkcoffee);
-    --bs-card-border-color: var(--border);
-    --bs-card-border-radius: 0.5rem;
-    --bs-card-spacer-x: 1.4rem;
-    --bs-card-spacer-y: 1.4rem;
-
-    box-shadow: 0 2px 8px rgba(53, 40, 33, 0.06);
-}
-
-.resume-card {
-    border-top: 3px solid var(--camel);
-}
-
-.detail {
-    margin-bottom: 0.85rem;
-    color: var(--muted);
-    font-size: 0.95rem;
-    font-weight: bold;
-}
-
-.skills-list {
-    margin: 0;
-    padding-left: 1.2rem;
-}
-
-.skills-list li + li {
-    margin-top: 0.4rem;
-}
-
-.skills-list li::marker {
-    color: var(--darkwine);
-}
-
-.project-preview {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    object-position: top;
-    border-bottom: 1px solid var(--border);
-}
-
-.project-card .card-body p {
-    margin-bottom: 1.25rem;
-}
-
-/* ====================
-   Contact and Footer
-==================== */
-
-.contact-section {
-    padding-block: 2.5rem;
-    border-top: 1px solid var(--camel);
-    background-color: var(--warm-cream);
-}
-
-.contact-section h2 {
-    color: var(--deepwine);
-    font-style: italic;
-}
+/* ==========================
+   Footer
+========================== */
 
 .site-footer {
-    border-top: 3px solid var(--camel);
+    padding-block: 1.4rem;
+    border-top: 2px solid var(--gold);
     background-color: var(--navy);
     color: var(--ivory);
+    font-size: 0.95rem;
 }
 
-/* ====================
-   Tablet Layout
-==================== */
+.footer-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.site-footer a {
+    color: var(--ivory);
+    text-decoration-color: var(--gold);
+}
+
+/* ==========================
+   Tablet Layout | 720px and Up
+========================== */
 
 @media (min-width: 720px) {
     .name-row,
@@ -529,27 +699,34 @@ BUTTON STYLES
     }
 
     .name-row {
-        padding-block: 2rem;
+        gap: 2rem;
+        padding: 1.75rem 2rem;
     }
 
     .header-location {
-        text-align: right;
+        text-align: left;
     }
 
     .nav-list {
         flex-direction: row;
         flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .nav-list .nav-item + .nav-item {
+        border-left: 1px solid var(--gold);
     }
 
     .about-layout {
         grid-template-columns: 13rem minmax(0, 1fr);
-        align-items: center;
+        align-items: start;
         gap: 2rem;
     }
 
     .about-layout .intro-copy {
+        align-self: center;
         padding-left: 2rem;
-        border-left: 2px solid var(--camel);
+        border-left: 1px solid var(--gold);
     }
 
     .resume-grid {
@@ -559,21 +736,43 @@ BUTTON STYLES
     .resume-card:first-child {
         grid-column: 1 / -1;
     }
+
+    .projects-intro {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .project-summary .intro-copy {
+        padding-left: 2rem;
+        border-left: 1px solid var(--gold);
+    }
+
+    .contact-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 2rem;
+    }
 }
 
-/* ====================
-   Desktop Layout
-==================== */
+/* ==========================
+   Desktop Layout | 992px and Up
+========================== */
 
 @media (min-width: 992px) {
-    .hero {
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    .name-row {
+        padding: 2rem 2.5rem;
+    }
+
+    .about-hero {
         padding-block: 3.5rem;
     }
 
-    h1 {
-        font-size: 3.25rem;
-    }
-
+    /* Portrait on the left, introduction farther to the right. */
     .about-layout {
         grid-template-columns: minmax(18rem, 40%) minmax(0, 1fr);
         column-gap: 3rem;
@@ -587,17 +786,6 @@ BUTTON STYLES
         max-width: 240px;
     }
 
-    .projects-intro {
-        grid-template-columns: 1fr 2fr;
-        align-items: center;
-        gap: 2rem;
-    }
-
-    .projects-intro .intro-copy {
-        padding-left: 2rem;
-        border-left: 2px solid var(--camel);
-    }
-
     .section-block {
         padding-block: 3.5rem;
     }
@@ -608,5 +796,29 @@ BUTTON STYLES
 
     .resume-card:first-child {
         grid-column: auto;
+    }
+
+    .projects-banner {
+        min-height: 17rem;
+    }
+
+    .field-row {
+        grid-template-columns: 8.5rem minmax(0, 1fr);
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .question-field {
+        grid-template-columns: auto minmax(0, 1fr);
+        align-items: start;
+        column-gap: 0.75rem;
+    }
+
+    .question-field label {
+        padding-top: 0.6rem;
+    }
+
+    .question-field button {
+        grid-column: 2;
     }
 }
