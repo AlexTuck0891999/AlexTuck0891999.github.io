@@ -407,6 +407,27 @@ Bootstrap Nav
     text-decoration-thickness: 2px;
 }
 
+#about .intro-copy a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--parchment);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
+}
+
+#about .intro-copy a:hover,
+#about .intro-copy a:focus-visible {
+    color: var(--parchment);
+    text-decoration-thickness: currentColor;
+}
+
+#experience > h2 {
+    color: var(--forest);
+}
+
 /* ==========================
    Arched Portrait
 ========================== */
@@ -501,6 +522,10 @@ Bootstrap Nav
 
 .contact-section a {
     font-weight: 700;
+}
+
+#contact h2 {
+    color: var(--forest);
 }
 
 /* ==========================
@@ -684,6 +709,12 @@ Bootstrap Nav
 .site-footer a {
     color: var(--ivory);
     text-decoration-color: var(--gold);
+}
+
+.site-footer,
+.site-footer p,
+.site-footer a {
+    color: var(--parchment);
 }
 
 /* ==========================
