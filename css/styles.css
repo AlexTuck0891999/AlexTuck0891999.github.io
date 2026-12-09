@@ -330,8 +330,12 @@ Bootstrap Nav
     width: min(100%, 34rem);
     padding: 1rem 1.5rem;
     border: 1px solid var(--gold);
-    background-color: var(--ivory);
+    background-color: var(--gold);
     color: var(--deepwine);
+    font-weight: 700;
+    font-size: 4rem;
+    outline: 2px solid var(--deepwine);
+    outline-offset: -4px;
 }
 
 .projects-banner {
@@ -339,15 +343,44 @@ Bootstrap Nav
     background-color: var(--forest);
     background-image:
         linear-gradient(rgba(26, 43, 35, 0.65), rgba(26, 43, 35, 0.65)),
-        url("../images/baitshop-preview.png");
+        url("../images/whiteflowers.jpeg");
 
     background-position: center;
     background-size: cover;
 }
 
 .contact-banner {
-    background-color: var(--peach);
+    display: grid;
+    place-items: center;
+    padding: 2rem 5%;
+    background-color: var(--parchment);
+    text-align: center;
 }
+
+.contact-banner h1 {
+    width: min(100%, 34rem);
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--gold);
+    background-color: var(--gold);
+    color: var(--deepwine);
+    font-weight: 700;
+    font-size: 4rem;
+    outline: 2px solid var(--deepwine);
+    outline-offset: -4px;
+}
+
+.contact-banner {
+    min-height: 13rem;
+    background-color: var(--forest);
+    background-image:
+        linear-gradient(rgba(26, 43, 35, 0.65), rgba(26, 43, 35, 0.65)),
+        url("../images/walkingpath.jpeg");
+
+    background-position: center;
+    background-size: cover;
+}
+
+
 
 /* ==========================
    About Me
