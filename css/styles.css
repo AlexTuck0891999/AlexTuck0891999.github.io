@@ -275,8 +275,8 @@ Bootstrap Nav
 ========================== */
 
 .main-nav {
-    border-block: 1px solid var(--muted);
-    background-color: var(--muted);
+    border-block: 1px solid var(--gold);
+    background-color: var(--gold);
 }
 
 .nav-list {
@@ -580,6 +580,10 @@ Bootstrap Nav
 
 .portfolio-entry > a:last-child {
     font-weight: 700;
+}
+
+#linked-projects {
+    color: var(--forest);
 }
 
 /* ==========================
