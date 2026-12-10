@@ -336,6 +336,7 @@ Bootstrap Nav
     font-size: 4rem;
     outline: 2px solid var(--deepwine);
     outline-offset: -4px;
+    border-radius: 1rem;
 }
 
 .projects-banner {
@@ -367,6 +368,7 @@ Bootstrap Nav
     font-size: 4rem;
     outline: 2px solid var(--deepwine);
     outline-offset: -4px;
+    border-radius: 1rem;
 }
 
 .contact-banner {
@@ -631,7 +633,10 @@ Bootstrap Nav
 }
 
 .contact-panel h2 {
+    color: var(--deepwine);
+    font-style: italic;
     margin-bottom: 0.6rem;
+    font-size: 2rem;
 }
 
 .contact-panel p {
