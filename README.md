@@ -16,5 +16,5 @@ This project is the final assignment for the CIS 130 - Website Development cours
 
 ## Home Page Preview
 
-![My Website Landing Page] (images/final-resume-landing-page.png)
+![Project Screenshot](images/final-resume-landing-page.png)
 
