@@ -1,0 +1,305 @@
+/*
+Alex Tuck | 10/26/2026
+
+Color Palette
+
+Fern:           #628B48
+Moss Green:     #6AB547
+Golden Glow:    #EDD83D
+Pale Sky:       #C4D7F2
+Deep Walnut:    #573D1C
+
+White is used for story backgrounds and light text.
+
+*/
+
+/* include padding and borders inside element widths */
+* {
+    box-sizing: border-box;
+}
+
+/* ===================================================
+    Mobile first base style
+==================================================== */
+
+body {
+    margin: 0;
+    background-color: #C4D7F2; /* Pale Sky */
+    color: #573D1C; /* Deep Walnut */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* center the page content and limit max width */
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* header */
+.site-header {
+    padding: 28px 0;
+    border-bottom: 6px solid #EDD83D; /* Golden Glow */
+    background-color: #573D1C; /* Deep Walnut */
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    line-height: 1.1;
+}
+
+.tagline {
+    margin: 12px 0 0;
+}
+
+/* hidden until largest breakpoint */
+.edition {
+    display: none;
+}
+
+/* space above and below main */
+.page-layout {
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+/* navigation */
+.site-nav {
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #573D1C; /* Deep Walnut */
+    background-color: #6AB547; /* Moss Green */
+}
+
+.site-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+/* navigation links stack on small screens */
+.site-nav li {
+    display: block;
+}
+
+/* add space between nav */
+.site-nav li + li {
+    margin-top: 8px;
+}
+
+.site-nav a {
+    display: block;
+    padding: 12px;
+    background-color: #573D1C; /* Deep Walnut */
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #EDD83D; /* Golden Glow */
+    color: #573D1C; /* Deep Walnut */
+}
+
+/* hidden until 720px */
+.new-banner {
+    display: none;
+}
+
+/* stories */
+.story {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #628B48;
+    background-color: #FFFFFF;
+}
+
+.category {
+    margin: 0 0 10px;
+    color: #573D1C;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.story h2 {
+    margin: 0 0 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.65rem;
+    line-height: 1.2;
+}
+
+.byline {
+    margin: 0 0 16px;
+    color: #573D1C;
+    font-size: 0.85rem;
+}
+
+/* images fill the story width on small screens */
+.story-image {
+    display: block;
+    width: 100%;
+    height: 220px;
+    margin-bottom: 16px;
+    object-fit: cover;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #573D1C;
+    font-weight: bold;
+}
+
+.back-link:hover,
+.back-link:focus {
+    background-color: #EDD83D;
+}
+
+/*
+    clear floats so containers surround their content
+    this also keeps the footer below the page content
+*/
+.story::after,
+.stories::after,
+.page-layout::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* footer */
+.site-footer {
+    padding: 24px 0;
+    border-top: 4px solid #EDD83D;
+    background-color: #573D1C;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 6px 0;
+}
+
+/* ==================================================
+   576px AND WIDER
+
+   Change 1: Navigation links appear side by side.
+   Change 2: Story images float left, with text wrapping.
+   ================================================== */
+
+@media (min-width: 576px) {
+    .site-nav {
+        text-align: center;
+    }
+
+    .site-nav li {
+        display: inline-block;
+        margin: 4px;
+    }
+
+    .site-nav li + li {
+        margin-top: 4px;
+    }
+
+    .story-image {
+        float: left;
+        width: 42%;
+        height: 190px;
+        margin: 0 20px 12px 0;
+    }
+}
+
+/* ==================================================
+   720px AND WIDER
+
+   Change 1: Stories appear in two columns.
+   Change 2: The breaking news banner becomes visible.
+   Change 3: Images fill the width of each story column.
+   ================================================== */
+
+@media (min-width: 720px) {
+    .story {
+        float: left;
+        width: 48%;
+    }
+
+    /* Space between the two story columns. */
+    .story + .story {
+        margin-left: 4%;
+    }
+
+    .news-banner {
+        display: block;
+        margin-bottom: 20px;
+        padding: 14px 20px;
+        border-left: 5px solid #628B48;
+        background-color: #EDD83D;
+    }
+
+    .news-banner p {
+        margin: 0;
+    }
+
+    .story-image {
+        float: none;
+        width: 100%;
+        height: 210px;
+        margin: 0 0 16px;
+    }
+}
+
+/* ==================================================
+   992px AND WIDER
+
+   Change 1: Navigation moves into a left sidebar.
+   Change 2: Main content moves beside the sidebar.
+   Change 3: Edition information becomes visible.
+   ================================================== */
+
+@media (min-width: 992px) {
+    .site-nav {
+        float: left;
+        width: 22%;
+        text-align: left;
+    }
+
+    .site-nav li {
+        display: block;
+        margin: 0;
+    }
+
+    .site-nav li + li {
+        margin-top: 10px;
+    }
+
+    .site-nav a {
+        text-align: left;
+    }
+
+    #main-content {
+        float: right;
+        width: 75%;
+    }
+
+    .edition {
+        display: block;
+        margin: 0 0 12px;
+        font-size: 0.85rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    .site-header h1 {
+        font-size: 4.5rem;
+    }
+}
