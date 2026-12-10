@@ -456,7 +456,7 @@ Bootstrap Nav
 #about .intro-copy a:hover,
 #about .intro-copy a:focus-visible {
     color: var(--parchment);
-    text-decoration-thickness: currentColor;
+    text-decoration-thickness: auto;
 }
 
 #experience > h2 {
