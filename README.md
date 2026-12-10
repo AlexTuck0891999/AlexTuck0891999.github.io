@@ -12,7 +12,7 @@ This project is the final assignment for the CIS 130 - Website Development cours
 
 ## Live Website
 
-[View my Final Resume Webpage](https://AlexTuck0891999.github.io/AlexTuck0891999.github.io)FIX THIS WHEN DONE!!!
+[View my Final Resume Webpage](https://AlexTuck0891999.github.io/AlexTuck0891999.github.io)
 
 ## Home Page Preview
 
